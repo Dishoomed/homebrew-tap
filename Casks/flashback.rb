@@ -1,8 +1,8 @@
 cask "flashback" do
-  version "1.0.2"
-  sha256 "4c7c69f832293e79d56ac1a949e4b654066331b614b706fbffbf34e8d2889017"
+  version "2.0.1"
+  sha256 "287a4c3e3e31120df2fd1f40619a62ce7857bea60186d90da8b13b4a0d35c074"
 
-  url "https://github.com/arsalaanzaidi/Flashback/releases/download/v#{version}/Flashback-#{version}.zip"
+  url "https://github.com/arsalaanzaidi/Flashback/releases/download/v#{version}/Flashback-#{version}-macOS.zip"
   name "Flashback"
   desc "Clipboard history manager with a Spotlight-style panel"
   homepage "https://flashback.dishoomed.com/"
@@ -13,7 +13,7 @@ cask "flashback" do
   end
 
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: ">= :monterey"
 
   app "flashback.app", target: "Flashback.app"
 
