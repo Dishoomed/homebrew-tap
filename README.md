@@ -7,8 +7,18 @@ Homebrew casks for apps made by Dishoomed.
 Clipboard history for macOS. Website: https://flashback.dishoomed.com
 
 ```bash
+brew tap dishoomed/tap
+```
+
+```bash
+brew trust --cask dishoomed/tap/flashback
+```
+
+```bash
 brew install --cask dishoomed/tap/flashback
 ```
+
+Homebrew only loads casks from taps outside its official catalogue after you trust them; the second command trusts just this one cask.
 
 Flashback isn't notarized by Apple yet, so the first launch is blocked: open it once, click Done, then go to System Settings > Privacy & Security and click **Open Anyway**.
 

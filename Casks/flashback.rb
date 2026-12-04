@@ -13,6 +13,7 @@ cask "flashback" do
   end
 
   depends_on arch: :arm64
+  depends_on :macos
 
   app "flashback.app", target: "Flashback.app"
 
